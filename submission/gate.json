@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.02,
+ "min_same_top_pct": 97,
+ "max_vi_drop_pts": 3.34,
+ "why": "Vì trợ lý LogiX phải giữ đúng mã vận đơn, số liệu và quyết định vận hành khi gọi công cụ, tôi đặt trần KLD trung bình 0,02 và sàn trùng token xác suất cao nhất 97% so với logits 16 bit, đồng thời chỉ chấp nhận kém Q8_0 tối đa một câu đúng trên 30 bài tiếng Việt (khoảng 3,33 điểm phần trăm, đặt ngưỡng 3,34 để không loại mức giảm đúng một câu)."
 }
